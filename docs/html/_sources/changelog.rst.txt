@@ -27,6 +27,28 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+djapi-library 0.3.10 (2026-12-17)
+=================================
+
+New features
+------------
+
+-  (`#602 <https://github.com/kevinbowen777/djapi-library/issues/602>`_): Add support for Python 3.15
+
+-  (`#602 <https://github.com/kevinbowen777/djapi-library/issues/602>`_): Upgrade Django to 6.1.4
+
+
+Security updated
+----------------
+
+-  (`#600 <https://github.com/kevinbowen777/djapi-library/issues/600>`_): Rewrite GitHub actions with zizmor remediation
+
+
+Contributor-facing changes
+--------------------------
+
+-  (`#599 <https://github.com/kevinbowen777/djapi-library/issues/599>`_): Upgrade BitBucket remote repo URL
+
 djapi-library 0.3.9 (2026-11-05)
 ================================
 
